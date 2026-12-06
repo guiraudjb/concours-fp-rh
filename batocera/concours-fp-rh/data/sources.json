@@ -1826,5 +1826,67 @@
    "taille": 3177394,
    "url": "https://www.vie-publique.fr/files/rapport/pdf/194000473.pdf"
   }
+ ],
+ "10-166 DGAFP - Dossier individuel électronique des agents publics, arrêté du 28 octobre 2026": [
+  {
+   "fichier": "source/dgafp-nomenclature.pdf",
+   "titre": "DGAFP - Dossier individuel électronique des agents publics, arrêté du 28 octobre 2026",
+   "pages": 12,
+   "taille": 315450
+  }
+ ],
+ "13-25 Cour des comptes - Les marchés interministériels de formation des agents de l'État (2026)": [
+  {
+   "fichier": "source/ccomptes-marches-formation-2026.pdf",
+   "titre": "Cour des comptes - Les marchés interministériels de formation des agents de l'État (2026)",
+   "pages": 91,
+   "taille": 2029226
+  }
+ ],
+ "16-14 Cour des comptes - Contribution au rétablissement des finances publiques (1 sur 2)": [
+  {
+   "fichier": "source/ccomptes-retablissement-finances-publiques-2026.pdf",
+   "titre": "Cour des comptes - Contribution au rétablissement des finances publiques (1 sur 2)",
+   "pages": 123,
+   "taille": 2012443
+  }
+ ],
+ "16-15 Cour des comptes - Contribution au rétablissement des finances publiques (2 sur 2)": [
+  {
+   "fichier": "source/ccomptes-retablissement-finances-publiques-2026.pdf",
+   "titre": "Cour des comptes - Contribution au rétablissement des finances publiques (2 sur 2)",
+   "pages": 123,
+   "taille": 2012443
+  }
+ ],
+ "16-17 Cour des comptes - Le plan d'investissement France 2030 (2026)": [
+  {
+   "fichier": "source/ccomptes-france2030-2026.pdf",
+   "titre": "Cour des comptes - Le plan d'investissement France 2030 (2026)",
+   "pages": 129,
+   "taille": 3721970
+  }
+ ],
+ "16-53 Sénat - PLF 2027, finances publiques, fraudes, transformation et fonction publiques": [
+  {
+   "fichier": "source/senat-l26-156-315.pdf",
+   "titre": "Sénat - PLF 2027, finances publiques, fraudes, transformation et fonction publiques",
+   "pages": 109,
+   "taille": 1657752
+  }
+ ],
+ "16-54 Sénat - PLF 2027, avis fonction publique et transformation publique": [
+  {
+   "fichier": "source/senat-a26-162-5.pdf",
+   "titre": "Sénat - PLF 2027, avis fonction publique et transformation publique",
+   "pages": 24,
+   "taille": 594924
+  },
+  {
+   "fichier": "source/senat-a26-162-14.pdf",
+   "titre": "Sénat - PLF 2027, avis fonction publique et transformation publique",
+   "pages": 23,
+   "taille": 398163
+  }
  ]
 }
